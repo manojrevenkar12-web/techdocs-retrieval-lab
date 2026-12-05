@@ -1,0 +1,1551 @@
+{
+ "adapt_questions": 1364,
+ "docs": 1078,
+ "examples": [
+  {
+   "answer": "None",
+   "gold": "pandas:pandas.Series.ne",
+   "id": "eval-101-9",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 4
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 8
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "What is the default value of `level` in `ne`?",
+   "tier": "default"
+  },
+  {
+   "answer": "None",
+   "gold": "pandas:pandas.DataFrame.rename",
+   "id": "eval-101-12",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": false,
+     "rank": 1
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 5
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 9
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 7
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    }
+   },
+   "text": "pandas `rename`: what does `mapper` default to?",
+   "tier": "default"
+  },
+  {
+   "answer": "None",
+   "gold": "pandas:pandas.read_iceberg",
+   "id": "eval-101-14",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "What is the default value of `catalog_name` in `read_iceberg`?",
+   "tier": "default"
+  },
+  {
+   "answer": "1",
+   "gold": "pandas:pandas.Series.autocorr",
+   "id": "eval-101-19",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 6
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "If I don't pass `lag` to pandas `autocorr`, what value does it use?",
+   "tier": "default"
+  },
+  {
+   "answer": null,
+   "gold": "pandas:pandas.Series.sort_values",
+   "id": "eval-101-4",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": false,
+     "rank": 9
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": false,
+     "rank": 1
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": false,
+     "rank": 1
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": false,
+     "rank": 3
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "Where can I find sort by the entries in pandas?",
+   "tier": "described"
+  },
+  {
+   "answer": null,
+   "gold": "pandas:pandas.Series.values",
+   "id": "eval-101-6",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": false,
+     "rank": 2
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": false,
+     "rank": 2
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": false,
+     "rank": 2
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "How do I get Series as ndarray or ndarray-like depending on the dtype?",
+   "tier": "described"
+  },
+  {
+   "answer": null,
+   "gold": "pandas:pandas.Series.ne",
+   "id": "eval-101-10",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": false,
+     "rank": 4
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": false,
+     "rank": 4
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": false,
+     "rank": 4
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": false,
+     "rank": 4
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": false,
+     "rank": 9
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": false,
+     "rank": 7
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": false,
+     "rank": 4
+    }
+   },
+   "text": "How do I get Not equal to of column and other, element-wise?",
+   "tier": "described"
+  },
+  {
+   "answer": null,
+   "gold": "pandas:pandas.DataFrame.rename",
+   "id": "eval-101-13",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "Which pandas method provides rename columns or index labels?",
+   "tier": "described"
+  },
+  {
+   "answer": "0",
+   "gold": "pandas:pandas.DataFrame.prod",
+   "id": "eval-101-1",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": false,
+     "rank": 5
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    }
+   },
+   "text": "The pandas docs for the method that obtain cumulative product over a column list related functions. One of them takes `min_count`: what does it default to?",
+   "tier": "multi_hop"
+  },
+  {
+   "answer": "True",
+   "gold": "pandas:pandas.describe_option",
+   "id": "eval-101-2",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": false,
+     "rank": 4
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "I'm using the pandas function that configure the value of the chosen option or options. A related function mentioned in its docs has a `_print_desc` argument. What's its default?",
+   "tier": "multi_hop"
+  },
+  {
+   "answer": "<no_default>",
+   "gold": "pandas:pandas.DataFrame.to_numpy",
+   "id": "eval-101-7",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": false,
+     "rank": 3
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    }
+   },
+   "text": "The pandas docs for the method that get Series as ndarray or ndarray-like depending on the dtype list related functions. One of them takes `na_value`: what does it default to?",
+   "tier": "multi_hop"
+  },
+  {
+   "answer": "'auto'",
+   "gold": "pandas:pandas.read_parquet",
+   "id": "eval-101-15",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "bm25": {
+     "abstained": true,
+     "correct": false,
+     "rank": 6
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": false,
+     "rank": 6
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": false,
+     "rank": 6
+    }
+   },
+   "text": "I'm using the pandas function that load an Apache Iceberg table into a pandas DataFrame. A related function mentioned in its docs has a `engine` argument. What's its default?",
+   "tier": "multi_hop"
+  },
+  {
+   "answer": null,
+   "gold": "pandas:pandas.Series.cumprod",
+   "id": "eval-101-0",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "Can you explain `skipna` in pandas's `cumprod`?",
+   "tier": "named"
+  },
+  {
+   "answer": null,
+   "gold": "pandas:pandas.Series.ne",
+   "id": "eval-101-8",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "In pandas, what is the `axis` argument of ne for?",
+   "tier": "named"
+  },
+  {
+   "answer": null,
+   "gold": "pandas:pandas.DataFrame.nsmallest",
+   "id": "eval-101-21",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 6
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "In pandas, what is the `columns` argument of nsmallest for?",
+   "tier": "named"
+  },
+  {
+   "answer": null,
+   "gold": "pandas:pandas.Series.dropna",
+   "id": "eval-101-26",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 6
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    }
+   },
+   "text": "What does the `how` parameter of `dropna` do?",
+   "tier": "named"
+  },
+  {
+   "answer": null,
+   "gold": null,
+   "id": "eval-101-3",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "bm25": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    }
+   },
+   "text": "pandas `set_option`: what does `fill_value` default to?",
+   "tier": "unanswerable"
+  },
+  {
+   "answer": null,
+   "gold": null,
+   "id": "eval-101-5",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "bm25": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    }
+   },
+   "text": "pandas `sort_values`: what does `min_periods` default to?",
+   "tier": "unanswerable"
+  },
+  {
+   "answer": null,
+   "gold": null,
+   "id": "eval-101-11",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "bm25": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    }
+   },
+   "text": "pandas `ne`: what does `join` default to?",
+   "tier": "unanswerable"
+  },
+  {
+   "answer": null,
+   "gold": null,
+   "id": "eval-101-17",
+   "lib": "pandas",
+   "systems": {
+    "agent": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "bm25": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    }
+   },
+   "text": "pandas `Flags`: what does `subtype` default to?",
+   "tier": "unanswerable"
+  }
+ ],
+ "judges": {
+  "agreement": {
+   "estimated": {
+    "agent": 0.9325,
+    "agent_unchecked": 0.6478,
+    "bm25": 0.8808,
+    "dense_adapted": 0.8808,
+    "dense_ft": 0.7934,
+    "dense_ft_hn": 0.8009,
+    "dense_self": 0.7621,
+    "hybrid": 0.9355,
+    "hybrid_rerank": 0.94
+   },
+   "inflation": {
+    "agent": -0.0332,
+    "agent_unchecked": -0.0041,
+    "bm25": -0.0366,
+    "dense_adapted": 0.0038,
+    "dense_ft": 0.0136,
+    "dense_ft_hn": 0.0158,
+    "dense_self": 0.0128,
+    "hybrid": 0.0128,
+    "hybrid_rerank": 0.0026
+   },
+   "kappa": 0.6984,
+   "precision": 0.9532,
+   "recall": 0.9516,
+   "tau_vs_truth": 0.8733,
+   "true": {
+    "agent": 0.9657,
+    "agent_unchecked": 0.652,
+    "bm25": 0.9174,
+    "dense_adapted": 0.8771,
+    "dense_ft": 0.7798,
+    "dense_ft_hn": 0.7851,
+    "dense_self": 0.7492,
+    "hybrid": 0.9227,
+    "hybrid_rerank": 0.9374
+   }
+  },
+  "cross_encoder": {
+   "estimated": {
+    "agent": 0.3488,
+    "agent_unchecked": 0.3473,
+    "bm25": 0.3443,
+    "dense_adapted": 0.3375,
+    "dense_ft": 0.2971,
+    "dense_ft_hn": 0.3035,
+    "dense_self": 0.2851,
+    "hybrid": 0.3428,
+    "hybrid_rerank": 0.3526
+   },
+   "inflation": {
+    "agent": -0.6169,
+    "agent_unchecked": -0.3047,
+    "bm25": -0.5732,
+    "dense_adapted": -0.5396,
+    "dense_ft": -0.4827,
+    "dense_ft_hn": -0.4815,
+    "dense_self": -0.4642,
+    "hybrid": -0.5799,
+    "hybrid_rerank": -0.5848
+   },
+   "kappa": 0.1255,
+   "precision": 0.9607,
+   "recall": 0.3747,
+   "tau_vs_truth": 0.5556,
+   "true": {
+    "agent": 0.9657,
+    "agent_unchecked": 0.652,
+    "bm25": 0.9174,
+    "dense_adapted": 0.8771,
+    "dense_ft": 0.7798,
+    "dense_ft_hn": 0.7851,
+    "dense_self": 0.7492,
+    "hybrid": 0.9227,
+    "hybrid_rerank": 0.9374
+   }
+  },
+  "overlap": {
+   "estimated": {
+    "agent": 0.4962,
+    "agent_unchecked": 0.6606,
+    "bm25": 0.5158,
+    "dense_adapted": 0.4815,
+    "dense_ft": 0.4091,
+    "dense_ft_hn": 0.4152,
+    "dense_self": 0.3929,
+    "hybrid": 0.5041,
+    "hybrid_rerank": 0.494
+   },
+   "inflation": {
+    "agent": -0.4695,
+    "agent_unchecked": 0.0087,
+    "bm25": -0.4016,
+    "dense_adapted": -0.3956,
+    "dense_ft": -0.3707,
+    "dense_ft_hn": -0.3699,
+    "dense_self": -0.3563,
+    "hybrid": -0.4186,
+    "hybrid_rerank": -0.4434
+   },
+   "kappa": 0.0945,
+   "precision": 0.8926,
+   "recall": 0.5141,
+   "tau_vs_truth": 0.2778,
+   "true": {
+    "agent": 0.9657,
+    "agent_unchecked": 0.652,
+    "bm25": 0.9174,
+    "dense_adapted": 0.8771,
+    "dense_ft": 0.7798,
+    "dense_ft_hn": 0.7851,
+    "dense_self": 0.7492,
+    "hybrid": 0.9227,
+    "hybrid_rerank": 0.9374
+   }
+  },
+  "symbol_consistency": {
+   "estimated": {
+    "agent": 0.8616,
+    "agent_unchecked": 0.5366,
+    "bm25": 0.8552,
+    "dense_adapted": 0.8167,
+    "dense_ft": 0.7296,
+    "dense_ft_hn": 0.7447,
+    "dense_self": 0.71,
+    "hybrid": 0.8533,
+    "hybrid_rerank": 0.8707
+   },
+   "inflation": {
+    "agent": -0.1041,
+    "agent_unchecked": -0.1154,
+    "bm25": -0.0622,
+    "dense_adapted": -0.0603,
+    "dense_ft": -0.0502,
+    "dense_ft_hn": -0.0403,
+    "dense_self": -0.0392,
+    "hybrid": -0.0694,
+    "hybrid_rerank": -0.0667
+   },
+   "kappa": 0.7204,
+   "precision": 0.9875,
+   "recall": 0.9083,
+   "tau_vs_truth": 0.8889,
+   "true": {
+    "agent": 0.9657,
+    "agent_unchecked": 0.652,
+    "bm25": 0.9174,
+    "dense_adapted": 0.8771,
+    "dense_ft": 0.7798,
+    "dense_ft_hn": 0.7851,
+    "dense_self": 0.7492,
+    "hybrid": 0.9227,
+    "hybrid_rerank": 0.9374
+   }
+  }
+ },
+ "questions": 1647,
+ "seeds": [
+  101,
+  102,
+  103
+ ],
+ "silver_vs_verified_tau": 0.5353,
+ "systems": {
+  "agent": {
+   "answerable_r1": 0.7851,
+   "answerable_recall5": 0.9502,
+   "answerable_recall5_sd": 0.0062,
+   "calls": 1.3216,
+   "default_acc": 1.0,
+   "default_mrr": 0.9606,
+   "default_r1": 0.9346,
+   "default_r5": 0.9944,
+   "described_acc": 0.6696,
+   "described_mrr": 0.7809,
+   "described_r1": 0.6696,
+   "described_r1_sd": 0.0165,
+   "described_r5": 0.9259,
+   "multi_hop_acc": 0.912,
+   "multi_hop_acc_sd": 0.0182,
+   "multi_hop_mrr": 0.5864,
+   "multi_hop_r1": 0.4329,
+   "multi_hop_r5": 0.8218,
+   "named_acc": 0.9894,
+   "named_mrr": 0.9654,
+   "named_r1": 0.9425,
+   "named_r5": 0.9936,
+   "p50_ms": 54.2722,
+   "p95_ms": 109.4583,
+   "unanswerable_acc": 0.9539,
+   "verifiable_acc": 0.9657,
+   "verifiable_acc_sd": 0.0019,
+   "wrong_answer_rate": 0.0302
+  },
+  "agent_unchecked": {
+   "answerable_r1": 0.7851,
+   "answerable_recall5": 0.9502,
+   "answerable_recall5_sd": 0.0062,
+   "calls": 1.3216,
+   "default_acc": 0.9925,
+   "default_mrr": 0.9606,
+   "default_r1": 0.9346,
+   "default_r5": 0.9944,
+   "described_acc": 0.6696,
+   "described_mrr": 0.7809,
+   "described_r1": 0.6696,
+   "described_r1_sd": 0.0165,
+   "described_r5": 0.9259,
+   "multi_hop_acc": 0.912,
+   "multi_hop_acc_sd": 0.0182,
+   "multi_hop_mrr": 0.5864,
+   "multi_hop_r1": 0.4329,
+   "multi_hop_r5": 0.8218,
+   "named_acc": 0.9627,
+   "named_mrr": 0.9654,
+   "named_r1": 0.9425,
+   "named_r5": 0.9936,
+   "p50_ms": 54.2722,
+   "p95_ms": 109.4583,
+   "unanswerable_acc": 0.2367,
+   "verifiable_acc": 0.652,
+   "verifiable_acc_sd": 0.006,
+   "wrong_answer_rate": 0.3439
+  },
+  "bm25": {
+   "answerable_r1": 0.7366,
+   "answerable_recall5": 0.9153,
+   "answerable_recall5_sd": 0.0,
+   "calls": 1.0,
+   "default_acc": 0.9888,
+   "default_mrr": 0.9243,
+   "default_r1": 0.8796,
+   "default_r5": 0.9776,
+   "described_acc": 0.6622,
+   "described_mrr": 0.7674,
+   "described_r1": 0.6622,
+   "described_r1_sd": 0.0,
+   "described_r5": 0.9067,
+   "multi_hop_acc": 0.7083,
+   "multi_hop_acc_sd": 0.0,
+   "multi_hop_mrr": 0.4154,
+   "multi_hop_r1": 0.2639,
+   "multi_hop_r5": 0.6528,
+   "named_acc": 0.9776,
+   "named_mrr": 0.9338,
+   "named_r1": 0.8978,
+   "named_r5": 0.9776,
+   "p50_ms": 0.8234,
+   "p95_ms": 1.9141,
+   "unanswerable_acc": 0.9295,
+   "verifiable_acc": 0.9174,
+   "verifiable_acc_sd": 0.0,
+   "wrong_answer_rate": 0.0407
+  },
+  "dense_adapted": {
+   "answerable_r1": 0.5715,
+   "answerable_recall5": 0.8447,
+   "answerable_recall5_sd": 0.0109,
+   "calls": 1.0,
+   "default_acc": 0.9664,
+   "default_mrr": 0.7749,
+   "default_r1": 0.6685,
+   "default_r5": 0.9113,
+   "described_acc": 0.5548,
+   "described_mrr": 0.6821,
+   "described_r1": 0.5548,
+   "described_r1_sd": 0.0169,
+   "described_r5": 0.8526,
+   "multi_hop_acc": 0.5208,
+   "multi_hop_acc_sd": 0.0409,
+   "multi_hop_mrr": 0.2793,
+   "multi_hop_r1": 0.1528,
+   "multi_hop_r5": 0.4699,
+   "named_acc": 0.9531,
+   "named_mrr": 0.7852,
+   "named_r1": 0.6773,
+   "named_r5": 0.9297,
+   "p50_ms": 0.3942,
+   "p95_ms": 0.5998,
+   "unanswerable_acc": 0.9278,
+   "verifiable_acc": 0.8771,
+   "verifiable_acc_sd": 0.0108,
+   "wrong_answer_rate": 0.0441
+  },
+  "dense_ft": {
+   "answerable_r1": 0.3083,
+   "answerable_recall5": 0.5327,
+   "answerable_recall5_sd": 0.0149,
+   "calls": 1.0,
+   "default_acc": 0.8142,
+   "default_mrr": 0.5225,
+   "default_r1": 0.4136,
+   "default_r5": 0.6657,
+   "described_acc": 0.2526,
+   "described_mrr": 0.3466,
+   "described_r1": 0.2526,
+   "described_r1_sd": 0.0273,
+   "described_r5": 0.4711,
+   "multi_hop_acc": 0.2685,
+   "multi_hop_acc_sd": 0.0291,
+   "multi_hop_mrr": 0.1016,
+   "multi_hop_r1": 0.0532,
+   "multi_hop_r5": 0.1597,
+   "named_acc": 0.7199,
+   "named_mrr": 0.4965,
+   "named_r1": 0.3855,
+   "named_r5": 0.6411,
+   "p50_ms": 0.416,
+   "p95_ms": 0.6046,
+   "unanswerable_acc": 0.9399,
+   "verifiable_acc": 0.7798,
+   "verifiable_acc_sd": 0.0088,
+   "wrong_answer_rate": 0.0385
+  },
+  "dense_ft_hn": {
+   "answerable_r1": 0.3252,
+   "answerable_recall5": 0.5617,
+   "answerable_recall5_sd": 0.0207,
+   "calls": 1.0,
+   "default_acc": 0.8273,
+   "default_mrr": 0.5476,
+   "default_r1": 0.4332,
+   "default_r5": 0.6984,
+   "described_acc": 0.2637,
+   "described_mrr": 0.3651,
+   "described_r1": 0.2637,
+   "described_r1_sd": 0.0082,
+   "described_r5": 0.4993,
+   "multi_hop_acc": 0.2569,
+   "multi_hop_acc_sd": 0.0,
+   "multi_hop_mrr": 0.1132,
+   "multi_hop_r1": 0.0602,
+   "multi_hop_r5": 0.1782,
+   "named_acc": 0.754,
+   "named_mrr": 0.5236,
+   "named_r1": 0.4121,
+   "named_r5": 0.672,
+   "p50_ms": 0.4801,
+   "p95_ms": 0.7122,
+   "unanswerable_acc": 0.9443,
+   "verifiable_acc": 0.7851,
+   "verifiable_acc_sd": 0.0055,
+   "wrong_answer_rate": 0.0385
+  },
+  "dense_self": {
+   "answerable_r1": 0.2561,
+   "answerable_recall5": 0.4855,
+   "answerable_recall5_sd": 0.0133,
+   "calls": 1.0,
+   "default_acc": 0.7778,
+   "default_mrr": 0.4794,
+   "default_r1": 0.3641,
+   "default_r5": 0.6359,
+   "described_acc": 0.1896,
+   "described_mrr": 0.2848,
+   "described_r1": 0.1896,
+   "described_r1_sd": 0.0103,
+   "described_r5": 0.4141,
+   "multi_hop_acc": 0.1713,
+   "multi_hop_acc_sd": 0.041,
+   "multi_hop_mrr": 0.0711,
+   "multi_hop_r1": 0.0324,
+   "multi_hop_r5": 0.1181,
+   "named_acc": 0.6624,
+   "named_mrr": 0.4399,
+   "named_r1": 0.3312,
+   "named_r5": 0.5857,
+   "p50_ms": 0.4801,
+   "p95_ms": 0.6722,
+   "unanswerable_acc": 0.9399,
+   "verifiable_acc": 0.7492,
+   "verifiable_acc_sd": 0.0179,
+   "wrong_answer_rate": 0.0358
+  },
+  "hybrid": {
+   "answerable_r1": 0.7223,
+   "answerable_recall5": 0.9175,
+   "answerable_recall5_sd": 0.0033,
+   "calls": 1.0,
+   "default_acc": 0.9944,
+   "default_mrr": 0.902,
+   "default_r1": 0.8487,
+   "default_r5": 0.9748,
+   "described_acc": 0.677,
+   "described_mrr": 0.7811,
+   "described_r1": 0.677,
+   "described_r1_sd": 0.0139,
+   "described_r5": 0.917,
+   "multi_hop_acc": 0.7014,
+   "multi_hop_acc_sd": 0.0227,
+   "multi_hop_mrr": 0.3968,
+   "multi_hop_r1": 0.2338,
+   "multi_hop_r5": 0.6481,
+   "named_acc": 0.9819,
+   "named_mrr": 0.9144,
+   "named_r1": 0.8679,
+   "named_r5": 0.9766,
+   "p50_ms": 1.5201,
+   "p95_ms": 2.7156,
+   "unanswerable_acc": 0.9391,
+   "verifiable_acc": 0.9227,
+   "verifiable_acc_sd": 0.006,
+   "wrong_answer_rate": 0.0362
+  },
+  "hybrid_rerank": {
+   "answerable_r1": 0.7632,
+   "answerable_recall5": 0.9317,
+   "answerable_recall5_sd": 0.005,
+   "calls": 1.0,
+   "default_acc": 1.0,
+   "default_mrr": 0.9603,
+   "default_r1": 0.9346,
+   "default_r5": 0.9935,
+   "described_acc": 0.6696,
+   "described_mrr": 0.7809,
+   "described_r1": 0.6696,
+   "described_r1_sd": 0.0165,
+   "described_r5": 0.9259,
+   "multi_hop_acc": 0.6944,
+   "multi_hop_acc_sd": 0.015,
+   "multi_hop_mrr": 0.4085,
+   "multi_hop_r1": 0.2431,
+   "multi_hop_r5": 0.6644,
+   "named_acc": 0.9894,
+   "named_mrr": 0.9642,
+   "named_r1": 0.9414,
+   "named_r5": 0.9925,
+   "p50_ms": 47.6924,
+   "p95_ms": 62.4282,
+   "unanswerable_acc": 0.9704,
+   "verifiable_acc": 0.9374,
+   "verifiable_acc_sd": 0.0019,
+   "wrong_answer_rate": 0.0211
+  }
+ },
+ "tiers": {
+  "default": 357,
+  "described": 450,
+  "multi_hop": 144,
+  "named": 313,
+  "unanswerable": 383
+ },
+ "train_questions": 7895
+}

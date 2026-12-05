@@ -16,31 +16,35 @@ trained or tuned on.
 
 ## Results on held-out libraries
 
-Primary results: dev libraries (held-out not run yet). 786 questions over 2,717 documents; models trained with seeds 1, 2, 3.
+Primary results: held-out libraries (pandas, scikit-learn, SQLAlchemy), never seen in training or tuning. 1,647 questions over 1,078 documents; models trained with seeds 101, 102, 103.
 
 |  | BM25 | Hybrid + cross-encoder | Agent, unchecked reader | **Agent, checked reader** |
 |---|---:|---:|---:|---:|
-| Verified accuracy (answer checked against the code) | 95.1% | 95.1% | 61.7% | **96.5%** |
-| Wrong answers (answered and wrong) | 3.0% | 2.5% | 37.5% | **2.9%** |
-| Right abstentions on questions with no answer | 95.2% | 95.6% | 20.5% | **94.7%** |
-| Two-hop questions answered | 67.7% | 65.6% | 89.2% | **89.2%** |
-| Right doc first, question describes but never names it | 65.9% | 71.3% | 71.3% | **71.3%** |
-| Retrieval time, 95th percentile (2 CPU cores) | 4 ms | 66 ms | 96 ms | **96 ms** |
+| Verified accuracy (answer checked against the code) | 91.7% | 93.7% | 65.2% | **96.6%** |
+| Wrong answers (answered and wrong) | 4.1% | 2.1% | 34.4% | **3.0%** |
+| Right abstentions on questions with no answer | 93.0% | 97.0% | 23.7% | **95.4%** |
+| Two-hop questions answered | 70.8% | 69.4% | 91.2% | **91.2%** |
+| Right doc first, question describes but never names it | 66.2% | 67.0% | 67.0% | **67.0%** |
+| Retrieval time, 95th percentile (2 CPU cores) | 2 ms | 62 ms | 109 ms | **109 ms** |
 
 **16 of 16 pre-registered claims hold** ([claims](#pre-registered-claims)).
 
 - **The reader's symbol check matters more than any model.** Without it, the agent answers questions that have no
   answer: it finds *some* function with the parameter and reports that default. Unchecked, it is wrong on
-  37.5% of verifiable questions and abstains correctly 20.5% of the time; checked, wrong
-  2.9%, right abstentions 94.7%.
-- **Following "See Also" links answers two-hop questions**: 89.2% for the agent against 65.6% for the
-  same retriever without it, at 1.26 retrieval calls per question on average.
+  34.4% of verifiable questions and abstains correctly 23.7% of the time; checked, wrong
+  3.0%, right abstentions 95.4%.
+- **Following "See Also" links answers two-hop questions**: 91.2% for the agent against 69.4% for the
+  same retriever without it, at 1.32 retrieval calls per question on average.
+- **Encoders trained on other libraries do not transfer; label-free adaptation fixes most of it.** Trained on dev
+  libraries with synthetic questions, the dense encoder puts the right document first 63.9% of the time on dev
+  libraries but only 30.8% on the unseen ones. Adapting it with 1,364 synthetic questions written from
+  the new library's own docs, still with no labels, lifts that to 57.1%.
 - **When the question describes a function without naming it**, the right document comes first for BM25
-  65.9%, the self-supervised encoder 46.4%, the encoder after synthetic questions, hard negatives and
-  label-free adaptation 63.6%, the hybrid 73.6% and the hybrid with the cross-encoder 71.3%.
-- **Judges without labels:** the structural symbol-and-parameter check agrees with the truth at κ 0.84;
-  agreement between two systems at κ 0.76; the cross-encoder used as a judge at κ 0.13; word
-  overlap at κ 0.03. A model judging answers is the least trustworthy judge here.
+  66.2%, the self-supervised encoder 19.0%, the encoder after synthetic questions, hard negatives and
+  label-free adaptation 55.5%, the hybrid 67.7% and the hybrid with the cross-encoder 67.0%.
+- **Judges without labels:** the structural symbol-and-parameter check agrees with the truth at κ 0.72;
+  agreement between two systems at κ 0.70; the cross-encoder used as a judge at κ 0.13; word
+  overlap at κ 0.09. A model judging answers is the least trustworthy judge here.
 
 ## How it works
 
@@ -69,36 +73,36 @@ flowchart LR
   right answer "the docs do not say". About half the questions are checked this way, exactly.
 - **Training without labels.** The bi-encoder learns from the docs (summary, parameter and sentence pairs), then from
   7,859 synthetic questions on dev docs, then from mined hard negatives. On a new library it adapts with
-  3,317 synthetic questions written from that library's own docs, using templates the benchmark never uses.
+  1,364 synthetic questions written from that library's own docs, using templates the benchmark never uses.
 - **Judges that never see the answer**, scored against the code-verified questions before anyone trusts them.
 
 ## All systems
 
 | System | Verified accuracy (± sd over seeds) | Wrong answers | Right doc first | Right doc in top 5 | Retrieval calls | p50 ms | p95 ms |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| BM25 | 95.1% ± 0.0 | 3.0% | 79.2% | 93.0% | 1.00 | 1.8 | 4 |
-| Dense, self-supervised only | 82.5% ± 0.2 | 8.2% | 46.2% | 72.5% | 1.00 | 0.6 | 1 |
-| Dense, + synthetic questions | 88.5% ± 0.6 | 7.0% | 63.9% | 90.0% | 1.00 | 0.6 | 1 |
-| Dense, + hard negatives | 89.2% ± 1.4 | 7.0% | 59.9% | 89.1% | 1.00 | 0.6 | 1 |
-| Dense, + label-free adaptation | 89.5% ± 0.6 | 7.1% | 68.3% | 92.4% | 1.00 | 0.6 | 1 |
-| Hybrid (BM25 + dense, RRF) | 93.2% ± 0.5 | 4.1% | 80.7% | 94.3% | 1.00 | 2.8 | 5 |
-| Hybrid + cross-encoder | 95.1% ± 0.5 | 2.5% | 83.2% | 94.7% | 1.00 | 46.5 | 66 |
-| **Agent** (links, parameter search) + checked reader | 96.5% ± 0.4 | 2.9% | 83.8% | 95.5% | 1.26 | 47.0 | 96 |
-| Agent, reader without the symbol check | 61.7% ± 0.4 | 37.5% | 83.8% | 95.5% | 1.26 | 47.0 | 96 |
+| BM25 | 91.7% ± 0.0 | 4.1% | 73.7% | 91.5% | 1.00 | 0.8 | 2 |
+| Dense, self-supervised only | 74.9% ± 1.8 | 3.6% | 25.6% | 48.5% | 1.00 | 0.5 | 1 |
+| Dense, + synthetic questions | 78.0% ± 0.9 | 3.9% | 30.8% | 53.3% | 1.00 | 0.4 | 1 |
+| Dense, + hard negatives | 78.5% ± 0.5 | 3.9% | 32.5% | 56.2% | 1.00 | 0.5 | 1 |
+| Dense, + label-free adaptation | 87.7% ± 1.1 | 4.4% | 57.1% | 84.5% | 1.00 | 0.4 | 1 |
+| Hybrid (BM25 + dense, RRF) | 92.3% ± 0.6 | 3.6% | 72.2% | 91.8% | 1.00 | 1.5 | 3 |
+| Hybrid + cross-encoder | 93.7% ± 0.2 | 2.1% | 76.3% | 93.2% | 1.00 | 47.7 | 62 |
+| **Agent** (links, parameter search) + checked reader | 96.6% ± 0.2 | 3.0% | 78.5% | 95.0% | 1.32 | 54.3 | 109 |
+| Agent, reader without the symbol check | 65.2% ± 0.6 | 34.4% | 78.5% | 95.0% | 1.32 | 54.3 | 109 |
 
 ### By question tier
 
-| System | Names the function (164) | Default value (185) | Describes it, no name (217) | Two hops via See Also (31) | No answer exists (189) |
+| System | Names the function (313) | Default value (357) | Describes it, no name (450) | Two hops via See Also (144) | No answer exists (383) |
 |---|---:|---:|---:|---:|---:|
-| BM25 | 93.3% | 89.7% / 99.5% | 65.9% | 35.5% / 67.7% | 95.2% abstained |
-| Dense, self-supervised only | 49.8% | 49.4% / 85.6% | 46.4% | 6.5% / 48.4% | 85.0% abstained |
-| Dense, + synthetic questions | 70.5% | 67.2% / 96.4% | 63.6% | 11.8% / 60.2% | 85.4% abstained |
-| Dense, + hard negatives | 70.1% | 66.7% / 97.5% | 52.5% | 16.1% / 60.2% | 85.9% abstained |
-| Dense, + label-free adaptation | 76.8% | 75.0% / 98.4% | 63.6% | 17.2% / 60.2% | 85.5% abstained |
-| Hybrid (BM25 + dense, RRF) | 90.2% | 89.2% / 99.3% | 73.6% | 29.0% / 64.5% | 91.9% abstained |
-| Hybrid + cross-encoder | 95.9% | 96.4% / 99.5% | 71.3% | 20.4% / 65.6% | 95.6% abstained |
-| **Agent** (links, parameter search) + checked reader | 95.9% | 96.4% / 99.5% | 71.3% | 31.2% / 89.2% | 94.7% abstained |
-| Agent, reader without the symbol check | 95.9% | 96.4% / 99.3% | 71.3% | 31.2% / 89.2% | 20.5% abstained |
+| BM25 | 89.8% | 88.0% / 98.9% | 66.2% | 26.4% / 70.8% | 93.0% abstained |
+| Dense, self-supervised only | 33.1% | 36.4% / 77.8% | 19.0% | 3.2% / 17.1% | 94.0% abstained |
+| Dense, + synthetic questions | 38.6% | 41.4% / 81.4% | 25.3% | 5.3% / 26.9% | 94.0% abstained |
+| Dense, + hard negatives | 41.2% | 43.3% / 82.7% | 26.4% | 6.0% / 25.7% | 94.4% abstained |
+| Dense, + label-free adaptation | 67.7% | 66.8% / 96.6% | 55.5% | 15.3% / 52.1% | 92.8% abstained |
+| Hybrid (BM25 + dense, RRF) | 86.8% | 84.9% / 99.4% | 67.7% | 23.4% / 70.1% | 93.9% abstained |
+| Hybrid + cross-encoder | 94.1% | 93.5% / 100.0% | 67.0% | 24.3% / 69.4% | 97.0% abstained |
+| **Agent** (links, parameter search) + checked reader | 94.2% | 93.5% / 100.0% | 67.0% | 43.3% / 91.2% | 95.4% abstained |
+| Agent, reader without the symbol check | 94.2% | 93.5% / 99.2% | 67.0% | 43.3% / 91.2% | 23.7% abstained |
 
 Cells: right document first; for default-value and two-hop questions, right document first / answer right.
 
@@ -109,17 +113,30 @@ far each one can be trusted.
 
 | Judge (never sees the answer) | Precision | Recall | Agreement with truth (κ) | Ranks systems like the truth (τ) | Most over / under-estimated system |
 |---|---:|---:|---:|---:|---:|
-| Two systems agree | 97.0% | 97.1% | 0.76 | 0.86 | +2.1 / -4.9 pts |
-| Cross-encoder (a model judging) | 97.1% | 43.8% | 0.13 | 0.57 | -22.1 / -56.1 pts |
-| Word overlap with the cited doc | 89.6% | 49.7% | 0.03 | -0.32 | -2.3 / -49.7 pts |
-| Symbol and parameter check | 99.4% | 96.3% | 0.84 | 0.87 | -1.2 / -4.6 pts |
+| Two systems agree | 95.3% | 95.2% | 0.70 | 0.87 | +1.6 / -3.7 pts |
+| Cross-encoder (a model judging) | 96.1% | 37.5% | 0.13 | 0.56 | -30.5 / -61.7 pts |
+| Word overlap with the cited doc | 89.3% | 51.4% | 0.09 | 0.28 | +0.9 / -46.9 pts |
+| Symbol and parameter check | 98.8% | 90.8% | 0.72 | 0.89 | -3.9 / -11.5 pts |
 
 Ranking systems by provenance (was the source document retrieved first?) agrees with ranking them by verified answer
-accuracy at τ = 0.46.
+accuracy at τ = 0.54.
 
 ## Dev libraries against held-out libraries
 
-_Held-out libraries have not been run._
+| System | Measure | Dev libraries | Held-out libraries |
+|---|---|---:|---:|
+| BM25 | Verified accuracy | 95.1% | 91.7% |
+| BM25 | Wrong answers | 3.0% | 4.1% |
+| BM25 | Described, right doc first | 65.9% | 66.2% |
+| BM25 | Two-hop answered | 67.7% | 70.8% |
+| Hybrid + cross-encoder | Verified accuracy | 95.1% | 93.7% |
+| Hybrid + cross-encoder | Wrong answers | 2.5% | 2.1% |
+| Hybrid + cross-encoder | Described, right doc first | 71.3% | 67.0% |
+| Hybrid + cross-encoder | Two-hop answered | 65.6% | 69.4% |
+| Agent (links, parameter search) + checked reader | Verified accuracy | 96.5% | 96.6% |
+| Agent (links, parameter search) + checked reader | Wrong answers | 2.9% | 3.0% |
+| Agent (links, parameter search) + checked reader | Described, right doc first | 71.3% | 67.0% |
+| Agent (links, parameter search) + checked reader | Two-hop answered | 89.2% | 91.2% |
 
 ## Pre-registered claims
 
@@ -127,22 +144,22 @@ Registered in `configs/evals.yml` and committed with the dev results before the 
 
 |  | Claim | Measured | Against |
 |---|---|---:|---:|
-| ✅ | Following See Also links answers at least 10% more two-hop questions than the same retriever without the agent. | 1.361 | 1.100 |
-| ✅ | The agent needs at most 1.5 retrieval calls per question on average. | 1.264 | 1.500 |
-| ✅ | Checking the named symbol cuts wrong answers to at most a quarter of the unchecked reader's. | 0.077 | 0.250 |
-| ✅ | The agent abstains on at least 90% of questions that have no answer. | 0.947 | 0.900 |
-| ✅ | The agent is right on at least 90% of questions the code can verify. | 0.965 | 0.900 |
-| ✅ | The agent is at least as accurate as BM25 on verified questions. | 0.965 | 0.951 |
-| ✅ | Training on synthetic questions puts the right document first more often than self-supervision alone. | 0.639 | 0.462 |
-| ✅ | Adapting to the new library's own docs, with no labels, puts the right document first more often than not adapting. | 0.683 | 0.599 |
-| ✅ | When a question describes a function without naming it, the hybrid finds it first more often than BM25. | 0.736 | 0.659 |
-| ✅ | The hybrid also beats the dense encoder alone on those questions. | 0.736 | 0.636 |
-| ✅ | The cross-encoder puts the right document first more often than the hybrid it reranks. | 0.832 | 0.807 |
-| ✅ | The symbol-and-parameter judge agrees with code-verified truth at kappa 0.6 or more. | 0.840 | 0.600 |
-| ✅ | The cross-encoder used as a judge agrees with the truth less than the structural judge. | 0.126 | 0.840 |
-| ✅ | The cross-encoder judge rejects more than 40% of right answers (recall under 0.6). | 0.438 | 0.600 |
-| ✅ | Ranking systems by provenance (right document first) agrees with ranking by verified accuracy (Kendall tau above 0). | 0.457 | 0.000 |
-| ✅ | The agent's 95th-percentile retrieval time stays under 300 ms on two CPU cores. | 95.998 | 300 |
+| ✅ | Following See Also links answers at least 10% more two-hop questions than the same retriever without the agent. | 1.313 | 1.100 |
+| ✅ | The agent needs at most 1.5 retrieval calls per question on average. | 1.322 | 1.500 |
+| ✅ | Checking the named symbol cuts wrong answers to at most a quarter of the unchecked reader's. | 0.088 | 0.250 |
+| ✅ | The agent abstains on at least 90% of questions that have no answer. | 0.954 | 0.900 |
+| ✅ | The agent is right on at least 90% of questions the code can verify. | 0.966 | 0.900 |
+| ✅ | The agent is at least as accurate as BM25 on verified questions. | 0.966 | 0.917 |
+| ✅ | Training on synthetic questions puts the right document first more often than self-supervision alone. | 0.308 | 0.256 |
+| ✅ | Adapting to the new library's own docs, with no labels, puts the right document first more often than not adapting. | 0.572 | 0.325 |
+| ✅ | When a question describes a function without naming it, the hybrid finds it first more often than BM25. | 0.677 | 0.662 |
+| ✅ | The hybrid also beats the dense encoder alone on those questions. | 0.677 | 0.555 |
+| ✅ | The cross-encoder puts the right document first more often than the hybrid it reranks. | 0.763 | 0.722 |
+| ✅ | The symbol-and-parameter judge agrees with code-verified truth at kappa 0.6 or more. | 0.720 | 0.600 |
+| ✅ | The cross-encoder used as a judge agrees with the truth less than the structural judge. | 0.126 | 0.720 |
+| ✅ | The cross-encoder judge rejects more than 40% of right answers (recall under 0.6). | 0.375 | 0.600 |
+| ✅ | Ranking systems by provenance (right document first) agrees with ranking by verified accuracy (Kendall tau above 0). | 0.535 | 0.000 |
+| ✅ | The agent's 95th-percentile retrieval time stays under 300 ms on two CPU cores. | 109.458 | 300 |
 
 ## Corpus
 
@@ -158,6 +175,10 @@ Registered in `configs/evals.yml` and committed with the dev results before the 
 | sqlalchemy | held-out | 361 | sqlalchemy, orm |
 
 ## Limits
+
+- **The weakest result:** on held-out questions that describe a function without naming it, nothing beats BM25 by
+  much (BM25 66.2%, hybrid 67.7%, with the cross-encoder 67.0%). The dense encoder,
+  small and trained from scratch, is the bottleneck; a pretrained embedding model is the obvious next step.
 
 - Questions are generated from templates and paraphrases of docstring summaries, not collected from users. Real
   questions are messier, longer and more often wrong about the API.

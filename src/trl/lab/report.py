@@ -142,6 +142,8 @@ def build() -> str:
         "self_desc": pct(m["dense_self"]["described_r1"]), "adapt_desc": pct(m["dense_adapted"]["described_r1"]),
         "bm25_desc": pct(m["bm25"]["described_r1"]), "hybrid_desc": pct(m["hybrid"]["described_r1"]),
         "rerank_desc": pct(m["hybrid_rerank"]["described_r1"]),
+        "ft_r1": pct(m["dense_ft"]["answerable_r1"]), "adapt_r1": pct(m["dense_adapted"]["answerable_r1"]),
+        "dev_ft_r1": pct(dev["systems"]["dense_ft"]["answerable_r1"]),
     }
     text = (ROOT / "docs" / "README.template.md").read_text(encoding="utf-8")
     text = re.sub(r"\{\{(\w+)\}\}", lambda x: vars_[x.group(1)], text)

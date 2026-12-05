@@ -28,6 +28,10 @@ Primary results: {{primary}}. {{questions}} questions over {{docs}} documents; m
   {{agent_wrong}}, right abstentions {{agent_abstain}}.
 - **Following "See Also" links answers two-hop questions**: {{agent_hop}} for the agent against {{rerank_hop}} for the
   same retriever without it, at {{agent_calls}} retrieval calls per question on average.
+- **Encoders trained on other libraries do not transfer; label-free adaptation fixes most of it.** Trained on dev
+  libraries with synthetic questions, the dense encoder puts the right document first {{dev_ft_r1}} of the time on dev
+  libraries but only {{ft_r1}} on the unseen ones. Adapting it with {{adapt_questions}} synthetic questions written from
+  the new library's own docs, still with no labels, lifts that to {{adapt_r1}}.
 - **When the question describes a function without naming it**, the right document comes first for BM25
   {{bm25_desc}}, the self-supervised encoder {{self_desc}}, the encoder after synthetic questions, hard negatives and
   label-free adaptation {{adapt_desc}}, the hybrid {{hybrid_desc}} and the hybrid with the cross-encoder {{rerank_desc}}.
@@ -98,6 +102,10 @@ Registered in `configs/evals.yml` and committed with the dev results before the 
 {{corpus_table}}
 
 ## Limits
+
+- **The weakest result:** on held-out questions that describe a function without naming it, nothing beats BM25 by
+  much (BM25 {{bm25_desc}}, hybrid {{hybrid_desc}}, with the cross-encoder {{rerank_desc}}). The dense encoder,
+  small and trained from scratch, is the bottleneck; a pretrained embedding model is the obvious next step.
 
 - Questions are generated from templates and paraphrases of docstring summaries, not collected from users. Real
   questions are messier, longer and more often wrong about the API.
