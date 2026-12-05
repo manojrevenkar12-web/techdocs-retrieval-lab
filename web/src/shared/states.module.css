@@ -1,0 +1,13 @@
+.skeleton { display: grid; gap: var(--space-4); padding: var(--space-6) 0; }
+.bar, .grid { background: linear-gradient(90deg, var(--rule-soft), var(--surface), var(--rule-soft)); background-size: 200% 100%;
+  border-radius: var(--radius-s); animation: shimmer 1.4s linear infinite; }
+.bar { height: var(--step-1); }
+.grid { height: 260px; }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .bar, .grid { animation: none; } }
+.error, .empty { padding: var(--space-6) 0; display: grid; gap: var(--space-3); justify-items: start; }
+.error h2 { color: var(--wrong); font-size: var(--step-2); }
+.empty h2 { font-size: var(--step-2); }
+.button { border: 1px solid var(--ink); background: var(--ink); color: var(--surface); border-radius: var(--radius-s);
+  padding: var(--space-2) var(--space-4); cursor: pointer; }
+.button:hover { background: var(--ink-2); }

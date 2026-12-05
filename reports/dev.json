@@ -1,0 +1,1551 @@
+{
+ "adapt_questions": 3317,
+ "docs": 2717,
+ "examples": [
+  {
+   "answer": "None",
+   "gold": "networkx:networkx.is_minimal_d_separator",
+   "id": "eval-1-3",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "If I don't pass `included` to NetworkX `is_minimal_d_separator`, what value does it use?",
+   "tier": "default"
+  },
+  {
+   "answer": "None",
+   "gold": "networkx:networkx.duplication_divergence_graph",
+   "id": "eval-1-5",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "NetworkX `duplication_divergence_graph`: what does `seed` default to?",
+   "tier": "default"
+  },
+  {
+   "answer": "None",
+   "gold": "networkx:networkx.k_components",
+   "id": "eval-1-8",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 4
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "NetworkX `k_components`: what does `flow_func` default to?",
+   "tier": "default"
+  },
+  {
+   "answer": "None",
+   "gold": "networkx:networkx.square_clustering",
+   "id": "eval-1-11",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "What is the default value of `nodes` in `square_clustering`?",
+   "tier": "default"
+  },
+  {
+   "answer": null,
+   "gold": "networkx:networkx.is_aperiodic",
+   "id": "eval-1-0",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": false,
+     "rank": 1
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "Where can I find determine whether a directed graph is aperiodic in NetworkX?",
+   "tier": "described"
+  },
+  {
+   "answer": null,
+   "gold": "networkx:networkx.k_components",
+   "id": "eval-1-9",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": false,
+     "rank": 1
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": false,
+     "rank": 1
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": false,
+     "rank": 1
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "Is there a NetworkX function to get the k-component structure of a network G?",
+   "tier": "described"
+  },
+  {
+   "answer": null,
+   "gold": "networkx:networkx.square_clustering",
+   "id": "eval-1-12",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": false,
+     "rank": 1
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": false,
+     "rank": 1
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": false,
+     "rank": 4
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "NetworkX: I need to work out the squares clustering coefficient for vertices. What should I call?",
+   "tier": "described"
+  },
+  {
+   "answer": null,
+   "gold": "networkx:networkx.reciprocity",
+   "id": "eval-1-14",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": false,
+     "rank": 1
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": false,
+     "rank": 3
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    }
+   },
+   "text": "Is there a NetworkX function to calculate the it in a directed graph?",
+   "tier": "described"
+  },
+  {
+   "answer": "None",
+   "gold": "networkx:networkx.edge_betweenness_centrality",
+   "id": "eval-1-27",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 9
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": false,
+     "rank": null
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": false,
+     "rank": 4
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": false,
+     "rank": 5
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": false,
+     "rank": 5
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": false,
+     "rank": 5
+    }
+   },
+   "text": "The NetworkX docs for the function that work out current-flow betweenness centrality for nodes list related functions. One of them takes `seed`: what does it default to?",
+   "tier": "multi_hop"
+  },
+  {
+   "answer": "None",
+   "gold": "networkx:networkx.tree_graph",
+   "id": "eval-1-35",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": true,
+     "correct": false,
+     "rank": 3
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": false,
+     "rank": 7
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": false,
+     "rank": 3
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 4
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": false,
+     "rank": 4
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": false,
+     "rank": 3
+    }
+   },
+   "text": "The NetworkX docs for the function that get data in tree format that is suitable for JSON serialization and use in JavaScript documents list related functions. One of them takes `backend`: what does it default to?",
+   "tier": "multi_hop"
+  },
+  {
+   "answer": "None",
+   "gold": "networkx:networkx.single_source_dijkstra",
+   "id": "eval-1-41",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 4
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 4
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 6
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": false,
+     "rank": 7
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 4
+    }
+   },
+   "text": "I'm using the NetworkX function that get the shortest weighted path length in G from source to target. A related function mentioned in its docs has a `cutoff` argument. What's its default?",
+   "tier": "multi_hop"
+  },
+  {
+   "answer": "None",
+   "gold": "networkx:networkx.single_source_dijkstra",
+   "id": "eval-1-53",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 6
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 6
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 6
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": false,
+     "rank": 4
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 3
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": false,
+     "rank": 7
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 6
+    }
+   },
+   "text": "I'm using the NetworkX function that get the shortest weighted path from source to target in G. A related function mentioned in its docs has a `cutoff` argument. What's its default?",
+   "tier": "multi_hop"
+  },
+  {
+   "answer": null,
+   "gold": "networkx:networkx.is_minimal_d_separator",
+   "id": "eval-1-2",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "What does the `z` parameter of `is_minimal_d_separator` do?",
+   "tier": "named"
+  },
+  {
+   "answer": null,
+   "gold": "networkx:networkx.k_components",
+   "id": "eval-1-7",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "Can you explain `flow_func` in NetworkX's `k_components`?",
+   "tier": "named"
+  },
+  {
+   "answer": null,
+   "gold": "networkx:networkx.square_clustering",
+   "id": "eval-1-10",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "Can you explain `nodes` in NetworkX's `square_clustering`?",
+   "tier": "named"
+  },
+  {
+   "answer": null,
+   "gold": "networkx:networkx.reciprocity",
+   "id": "eval-1-13",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "bm25": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_adapted": {
+     "abstained": false,
+     "correct": true,
+     "rank": 1
+    },
+    "dense_ft": {
+     "abstained": false,
+     "correct": true,
+     "rank": 2
+    },
+    "dense_ft_hn": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "dense_self": {
+     "abstained": false,
+     "correct": true,
+     "rank": 7
+    },
+    "hybrid": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    },
+    "hybrid_rerank": {
+     "abstained": false,
+     "correct": true,
+     "rank": 0
+    }
+   },
+   "text": "Can you explain `nodes` in NetworkX's `reciprocity`?",
+   "tier": "named"
+  },
+  {
+   "answer": null,
+   "gold": null,
+   "id": "eval-1-1",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "bm25": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    }
+   },
+   "text": "NetworkX `is_aperiodic`: what does `node_data` default to?",
+   "tier": "unanswerable"
+  },
+  {
+   "answer": null,
+   "gold": null,
+   "id": "eval-1-4",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "bm25": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    }
+   },
+   "text": "What is the default value of `delimiter` in `is_minimal_d_separator`?",
+   "tier": "unanswerable"
+  },
+  {
+   "answer": null,
+   "gold": null,
+   "id": "eval-1-6",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "agent_unchecked": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "bm25": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    }
+   },
+   "text": "NetworkX `duplication_divergence_graph`: what does `k` default to?",
+   "tier": "unanswerable"
+  },
+  {
+   "answer": null,
+   "gold": null,
+   "id": "eval-1-15",
+   "lib": "networkx",
+   "systems": {
+    "agent": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "agent_unchecked": {
+     "abstained": false,
+     "correct": false,
+     "rank": null
+    },
+    "bm25": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_adapted": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_ft_hn": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "dense_self": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    },
+    "hybrid_rerank": {
+     "abstained": true,
+     "correct": true,
+     "rank": null
+    }
+   },
+   "text": "What is the default value of `same_as_graph` in `reciprocity`?",
+   "tier": "unanswerable"
+  }
+ ],
+ "judges": {
+  "agreement": {
+   "estimated": {
+    "agent": 0.958,
+    "agent_unchecked": 0.6288,
+    "bm25": 0.9021,
+    "dense_adapted": 0.9021,
+    "dense_ft": 0.8872,
+    "dense_ft_hn": 0.8889,
+    "dense_self": 0.837,
+    "hybrid": 0.9523,
+    "hybrid_rerank": 0.9646
+   },
+   "inflation": {
+    "agent": -0.0066,
+    "agent_unchecked": 0.0115,
+    "bm25": -0.0486,
+    "dense_adapted": 0.0074,
+    "dense_ft": 0.0025,
+    "dense_ft_hn": -0.0033,
+    "dense_self": 0.0123,
+    "hybrid": 0.0206,
+    "hybrid_rerank": 0.014
+   },
+   "kappa": 0.7557,
+   "precision": 0.97,
+   "recall": 0.9712,
+   "tau_vs_truth": 0.8571,
+   "true": {
+    "agent": 0.9646,
+    "agent_unchecked": 0.6173,
+    "bm25": 0.9506,
+    "dense_adapted": 0.8947,
+    "dense_ft": 0.8848,
+    "dense_ft_hn": 0.8922,
+    "dense_self": 0.8247,
+    "hybrid": 0.9317,
+    "hybrid_rerank": 0.9506
+   }
+  },
+  "cross_encoder": {
+   "estimated": {
+    "agent": 0.4033,
+    "agent_unchecked": 0.3959,
+    "bm25": 0.3967,
+    "dense_adapted": 0.4,
+    "dense_ft": 0.3992,
+    "dense_ft_hn": 0.3975,
+    "dense_self": 0.3646,
+    "hybrid": 0.4033,
+    "hybrid_rerank": 0.4091
+   },
+   "inflation": {
+    "agent": -0.5613,
+    "agent_unchecked": -0.2214,
+    "bm25": -0.5539,
+    "dense_adapted": -0.4947,
+    "dense_ft": -0.4856,
+    "dense_ft_hn": -0.4947,
+    "dense_self": -0.4601,
+    "hybrid": -0.5284,
+    "hybrid_rerank": -0.5416
+   },
+   "kappa": 0.1264,
+   "precision": 0.9712,
+   "recall": 0.4382,
+   "tau_vs_truth": 0.5714,
+   "true": {
+    "agent": 0.9646,
+    "agent_unchecked": 0.6173,
+    "bm25": 0.9506,
+    "dense_adapted": 0.8947,
+    "dense_ft": 0.8848,
+    "dense_ft_hn": 0.8922,
+    "dense_self": 0.8247,
+    "hybrid": 0.9317,
+    "hybrid_rerank": 0.9506
+   }
+  },
+  "overlap": {
+   "estimated": {
+    "agent": 0.4675,
+    "agent_unchecked": 0.5942,
+    "bm25": 0.4765,
+    "dense_adapted": 0.4782,
+    "dense_ft": 0.4782,
+    "dense_ft_hn": 0.4733,
+    "dense_self": 0.4675,
+    "hybrid": 0.4815,
+    "hybrid_rerank": 0.4667
+   },
+   "inflation": {
+    "agent": -0.4971,
+    "agent_unchecked": -0.023,
+    "bm25": -0.4741,
+    "dense_adapted": -0.4165,
+    "dense_ft": -0.4066,
+    "dense_ft_hn": -0.4189,
+    "dense_self": -0.3572,
+    "hybrid": -0.4502,
+    "hybrid_rerank": -0.484
+   },
+   "kappa": 0.0328,
+   "precision": 0.8962,
+   "recall": 0.4966,
+   "tau_vs_truth": -0.3189,
+   "true": {
+    "agent": 0.9646,
+    "agent_unchecked": 0.6173,
+    "bm25": 0.9506,
+    "dense_adapted": 0.8947,
+    "dense_ft": 0.8848,
+    "dense_ft_hn": 0.8922,
+    "dense_self": 0.8247,
+    "hybrid": 0.9317,
+    "hybrid_rerank": 0.9506
+   }
+  },
+  "symbol_consistency": {
+   "estimated": {
+    "agent": 0.9309,
+    "agent_unchecked": 0.5753,
+    "bm25": 0.9383,
+    "dense_adapted": 0.87,
+    "dense_ft": 0.8494,
+    "dense_ft_hn": 0.8634,
+    "dense_self": 0.7786,
+    "hybrid": 0.9185,
+    "hybrid_rerank": 0.9366
+   },
+   "inflation": {
+    "agent": -0.0337,
+    "agent_unchecked": -0.042,
+    "bm25": -0.0123,
+    "dense_adapted": -0.0247,
+    "dense_ft": -0.0354,
+    "dense_ft_hn": -0.0288,
+    "dense_self": -0.0461,
+    "hybrid": -0.0132,
+    "hybrid_rerank": -0.014
+   },
+   "kappa": 0.8396,
+   "precision": 0.9943,
+   "recall": 0.9629,
+   "tau_vs_truth": 0.8733,
+   "true": {
+    "agent": 0.9646,
+    "agent_unchecked": 0.6173,
+    "bm25": 0.9506,
+    "dense_adapted": 0.8947,
+    "dense_ft": 0.8848,
+    "dense_ft_hn": 0.8922,
+    "dense_self": 0.8247,
+    "hybrid": 0.9317,
+    "hybrid_rerank": 0.9506
+   }
+  }
+ },
+ "questions": 786,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "silver_vs_verified_tau": 0.4571,
+ "systems": {
+  "agent": {
+   "answerable_r1": 0.8375,
+   "answerable_recall5": 0.9548,
+   "answerable_recall5_sd": 0.0036,
+   "calls": 1.2642,
+   "default_acc": 0.9946,
+   "default_mrr": 0.9782,
+   "default_r1": 0.964,
+   "default_r5": 0.9946,
+   "described_acc": 0.7127,
+   "described_mrr": 0.8068,
+   "described_r1": 0.7127,
+   "described_r1_sd": 0.0256,
+   "described_r5": 0.9232,
+   "multi_hop_acc": 0.8925,
+   "multi_hop_acc_sd": 0.0152,
+   "multi_hop_mrr": 0.4935,
+   "multi_hop_r1": 0.3118,
+   "multi_hop_r5": 0.7634,
+   "named_acc": 0.9898,
+   "named_mrr": 0.9719,
+   "named_r1": 0.9593,
+   "named_r5": 0.9878,
+   "p50_ms": 46.9785,
+   "p95_ms": 95.9983,
+   "unanswerable_acc": 0.9471,
+   "verifiable_acc": 0.9646,
+   "verifiable_acc_sd": 0.0042,
+   "wrong_answer_rate": 0.0288
+  },
+  "agent_unchecked": {
+   "answerable_r1": 0.8375,
+   "answerable_recall5": 0.9548,
+   "answerable_recall5_sd": 0.0036,
+   "calls": 1.2642,
+   "default_acc": 0.9928,
+   "default_mrr": 0.9782,
+   "default_r1": 0.964,
+   "default_r5": 0.9946,
+   "described_acc": 0.7127,
+   "described_mrr": 0.8068,
+   "described_r1": 0.7127,
+   "described_r1_sd": 0.0256,
+   "described_r5": 0.9232,
+   "multi_hop_acc": 0.8925,
+   "multi_hop_acc_sd": 0.0152,
+   "multi_hop_mrr": 0.4935,
+   "multi_hop_r1": 0.3118,
+   "multi_hop_r5": 0.7634,
+   "named_acc": 0.9675,
+   "named_mrr": 0.9719,
+   "named_r1": 0.9593,
+   "named_r5": 0.9878,
+   "p50_ms": 46.9785,
+   "p95_ms": 95.9983,
+   "unanswerable_acc": 0.2046,
+   "verifiable_acc": 0.6173,
+   "verifiable_acc_sd": 0.0035,
+   "wrong_answer_rate": 0.3753
+  },
+  "bm25": {
+   "answerable_r1": 0.7923,
+   "answerable_recall5": 0.9296,
+   "answerable_recall5_sd": 0.0,
+   "calls": 1.0,
+   "default_acc": 0.9946,
+   "default_mrr": 0.9293,
+   "default_r1": 0.8973,
+   "default_r5": 0.9676,
+   "described_acc": 0.659,
+   "described_mrr": 0.7591,
+   "described_r1": 0.659,
+   "described_r1_sd": 0.0,
+   "described_r5": 0.8848,
+   "multi_hop_acc": 0.6774,
+   "multi_hop_acc_sd": 0.0,
+   "multi_hop_mrr": 0.5033,
+   "multi_hop_r1": 0.3548,
+   "multi_hop_r5": 0.7097,
+   "named_acc": 0.9878,
+   "named_mrr": 0.9568,
+   "named_r1": 0.9329,
+   "named_r5": 0.9878,
+   "p50_ms": 1.7504,
+   "p95_ms": 4.1816,
+   "unanswerable_acc": 0.9524,
+   "verifiable_acc": 0.9506,
+   "verifiable_acc_sd": 0.0,
+   "wrong_answer_rate": 0.0296
+  },
+  "dense_adapted": {
+   "answerable_r1": 0.6834,
+   "answerable_recall5": 0.9241,
+   "answerable_recall5_sd": 0.0067,
+   "calls": 1.0,
+   "default_acc": 0.9838,
+   "default_mrr": 0.8411,
+   "default_r1": 0.7495,
+   "default_r5": 0.9568,
+   "described_acc": 0.6359,
+   "described_mrr": 0.7654,
+   "described_r1": 0.6359,
+   "described_r1_sd": 0.0164,
+   "described_r5": 0.9293,
+   "multi_hop_acc": 0.6022,
+   "multi_hop_acc_sd": 0.0402,
+   "multi_hop_mrr": 0.3136,
+   "multi_hop_r1": 0.172,
+   "multi_hop_r5": 0.5269,
+   "named_acc": 0.9715,
+   "named_mrr": 0.8559,
+   "named_r1": 0.7683,
+   "named_r5": 0.9553,
+   "p50_ms": 0.5609,
+   "p95_ms": 0.9145,
+   "unanswerable_acc": 0.8554,
+   "verifiable_acc": 0.8947,
+   "verifiable_acc_sd": 0.0062,
+   "wrong_answer_rate": 0.0708
+  },
+  "dense_ft": {
+   "answerable_r1": 0.6393,
+   "answerable_recall5": 0.8995,
+   "answerable_recall5_sd": 0.0068,
+   "calls": 1.0,
+   "default_acc": 0.964,
+   "default_mrr": 0.7783,
+   "default_r1": 0.6721,
+   "default_r5": 0.9171,
+   "described_acc": 0.6359,
+   "described_mrr": 0.7532,
+   "described_r1": 0.6359,
+   "described_r1_sd": 0.0136,
+   "described_r5": 0.9124,
+   "multi_hop_acc": 0.6022,
+   "multi_hop_acc_sd": 0.0805,
+   "multi_hop_mrr": 0.2574,
+   "multi_hop_r1": 0.1183,
+   "multi_hop_r5": 0.4839,
+   "named_acc": 0.9553,
+   "named_mrr": 0.808,
+   "named_r1": 0.7053,
+   "named_r5": 0.9411,
+   "p50_ms": 0.5924,
+   "p95_ms": 0.7519,
+   "unanswerable_acc": 0.8536,
+   "verifiable_acc": 0.8848,
+   "verifiable_acc_sd": 0.0062,
+   "wrong_answer_rate": 0.07
+  },
+  "dense_ft_hn": {
+   "answerable_r1": 0.5985,
+   "answerable_recall5": 0.8911,
+   "answerable_recall5_sd": 0.0144,
+   "calls": 1.0,
+   "default_acc": 0.9748,
+   "default_mrr": 0.7791,
+   "default_r1": 0.6667,
+   "default_r5": 0.9243,
+   "described_acc": 0.5253,
+   "described_mrr": 0.6815,
+   "described_r1": 0.5253,
+   "described_r1_sd": 0.01,
+   "described_r5": 0.8909,
+   "multi_hop_acc": 0.6022,
+   "multi_hop_acc_sd": 0.0663,
+   "multi_hop_mrr": 0.2823,
+   "multi_hop_r1": 0.1613,
+   "multi_hop_r5": 0.4731,
+   "named_acc": 0.9472,
+   "named_mrr": 0.8026,
+   "named_r1": 0.7012,
+   "named_r5": 0.9329,
+   "p50_ms": 0.5548,
+   "p95_ms": 0.7453,
+   "unanswerable_acc": 0.8589,
+   "verifiable_acc": 0.8922,
+   "verifiable_acc_sd": 0.0143,
+   "wrong_answer_rate": 0.07
+  },
+  "dense_self": {
+   "answerable_r1": 0.4618,
+   "answerable_recall5": 0.7253,
+   "answerable_recall5_sd": 0.0085,
+   "calls": 1.0,
+   "default_acc": 0.8559,
+   "default_mrr": 0.5957,
+   "default_r1": 0.4937,
+   "default_r5": 0.7405,
+   "described_acc": 0.4639,
+   "described_mrr": 0.5866,
+   "described_r1": 0.4639,
+   "described_r1_sd": 0.0207,
+   "described_r5": 0.7573,
+   "multi_hop_acc": 0.4839,
+   "multi_hop_acc_sd": 0.0527,
+   "multi_hop_mrr": 0.1499,
+   "multi_hop_r1": 0.0645,
+   "multi_hop_r5": 0.2581,
+   "named_acc": 0.8171,
+   "named_mrr": 0.6042,
+   "named_r1": 0.498,
+   "named_r5": 0.7541,
+   "p50_ms": 0.5674,
+   "p95_ms": 0.7823,
+   "unanswerable_acc": 0.8501,
+   "verifiable_acc": 0.8247,
+   "verifiable_acc_sd": 0.002,
+   "wrong_answer_rate": 0.0823
+  },
+  "hybrid": {
+   "answerable_r1": 0.8068,
+   "answerable_recall5": 0.943,
+   "answerable_recall5_sd": 0.0024,
+   "calls": 1.0,
+   "default_acc": 0.9928,
+   "default_mrr": 0.9311,
+   "default_r1": 0.8919,
+   "default_r5": 0.9856,
+   "described_acc": 0.7358,
+   "described_mrr": 0.817,
+   "described_r1": 0.7358,
+   "described_r1_sd": 0.0115,
+   "described_r5": 0.9171,
+   "multi_hop_acc": 0.6452,
+   "multi_hop_acc_sd": 0.0263,
+   "multi_hop_mrr": 0.4351,
+   "multi_hop_r1": 0.2903,
+   "multi_hop_r5": 0.6452,
+   "named_acc": 0.9898,
+   "named_mrr": 0.9401,
+   "named_r1": 0.9024,
+   "named_r5": 0.9858,
+   "p50_ms": 2.7603,
+   "p95_ms": 4.9959,
+   "unanswerable_acc": 0.9189,
+   "verifiable_acc": 0.9317,
+   "verifiable_acc_sd": 0.0047,
+   "wrong_answer_rate": 0.0412
+  },
+  "hybrid_rerank": {
+   "answerable_r1": 0.8319,
+   "answerable_recall5": 0.947,
+   "answerable_recall5_sd": 0.0021,
+   "calls": 1.0,
+   "default_acc": 0.9946,
+   "default_mrr": 0.9782,
+   "default_r1": 0.964,
+   "default_r5": 0.9946,
+   "described_acc": 0.7127,
+   "described_mrr": 0.8068,
+   "described_r1": 0.7127,
+   "described_r1_sd": 0.0256,
+   "described_r5": 0.9232,
+   "multi_hop_acc": 0.6559,
+   "multi_hop_acc_sd": 0.0152,
+   "multi_hop_mrr": 0.3752,
+   "multi_hop_r1": 0.2043,
+   "multi_hop_r5": 0.6129,
+   "named_acc": 0.9898,
+   "named_mrr": 0.9719,
+   "named_r1": 0.9593,
+   "named_r5": 0.9878,
+   "p50_ms": 46.5425,
+   "p95_ms": 66.493,
+   "unanswerable_acc": 0.9559,
+   "verifiable_acc": 0.9506,
+   "verifiable_acc_sd": 0.0053,
+   "wrong_answer_rate": 0.0247
+  }
+ },
+ "tiers": {
+  "default": 185,
+  "described": 217,
+  "multi_hop": 31,
+  "named": 164,
+  "unanswerable": 189
+ },
+ "train_questions": 7859
+}

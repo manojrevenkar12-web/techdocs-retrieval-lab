@@ -1,0 +1,20 @@
+# Settings for every experiment. Changing this file after the held-out lock fails `trl check`.
+seeds: { dev: [1, 2, 3], held_out: [101, 102, 103] }
+benchmark:
+  dev_per_tier: 60        # per library, from the dev documents kept out of training
+  held_out_per_tier: 150  # per library
+training:
+  self_epochs: 3
+  question_rounds: 3
+  ft_epochs: 3
+  hn_epochs: 2
+  adapt_epochs: 2
+  adapt_lr: 0.001
+  rerank_examples: 2500
+  rerank_negatives: 5
+  rerank_epochs: 2
+judges:
+  xenc_threshold: 0.0     # cross-encoder logit above which the judge calls an answer supported
+  overlap_threshold: 0.5  # share of the question's content words found in the cited document
+retrieval:
+  rerank_blend: 1.0       # hybrid-rank weight next to the cross-encoder score; chosen on dev seed 1 (0, 0.5, 1, 2, 100 tried)

@@ -1,0 +1,58 @@
+/* Tokens. Components read these; no colour, size or duration is written anywhere else.
+   System families checked with the dataviz validator on --surface (light): lightness band, chroma floor,
+   CVD and normal-vision separation, contrast >= 3:1. Every mark is also labelled with its system's name. */
+:root {
+  --bg: #eef0f5;
+  --surface: #fbfbfd;
+  --ink: #191b2e;
+  --ink-2: #4a4e66;
+  --ink-3: #7b7f96;
+  --rule: #d3d6e2;
+  --rule-soft: #e3e5ee;
+
+  --lexical: #c2410c;
+  --dense: #6d28d9;
+  --combined: #0284a8;
+  --combined-soft: #dcf0f6;
+
+  --right: #1d7044;
+  --right-soft: #dff0e6;
+  --wrong: #b42318;          /* reserved: wrong answers and broken claims, always with a word */
+  --wrong-soft: #fbe4e1;
+  --abstain: #7b7f96;
+
+  --serif: "Source Serif 4 Variable", Georgia, serif;
+  --sans: "Public Sans Variable", system-ui, sans-serif;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-3: 2.1rem;
+  --step-4: 2.9rem;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 40px;
+  --space-7: 64px;
+  --radius-s: 3px;
+  --radius-m: 8px;
+  --measure: 68ch;
+  --page: 1160px;
+  --dur-quick: 160ms;
+  --dur-standard: 280ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--bg); color: var(--ink); font-family: var(--sans); }
+body { margin: 0; font-size: var(--step-0); line-height: 1.55; }
+h1, h2, h3 { font-family: var(--serif); line-height: 1.12; margin: 0; font-weight: 600; }
+p { margin: 0; max-width: var(--measure); }
+code { font-size: 0.9em; background: var(--rule-soft); padding: 0 4px; border-radius: var(--radius-s); }
+:focus-visible { outline: 3px solid var(--combined); outline-offset: 2px; border-radius: var(--radius-s); }
+button { font: inherit; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+}

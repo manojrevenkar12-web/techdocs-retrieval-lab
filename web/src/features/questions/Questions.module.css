@@ -1,0 +1,16 @@
+.wrap { display: grid; gap: var(--space-4); }
+.tabs { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.tabs button { border: 1px solid var(--rule); background: var(--surface); border-radius: var(--radius-s); padding: var(--space-2) var(--space-3); cursor: pointer; color: var(--ink-2); font-size: var(--step--1); }
+.tabs .on { border-color: var(--ink); color: var(--ink); box-shadow: inset 0 -3px 0 var(--combined); }
+.count { color: var(--ink-3); font-variant-numeric: tabular-nums; margin-left: var(--space-1); }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.list > li { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius-m); padding: var(--space-4) var(--space-5); display: grid; gap: var(--space-2); }
+.q { font-family: var(--serif); font-size: var(--step-1); }
+.meta { color: var(--ink-3); font-size: var(--step--1); }
+.outcomes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-2); }
+.outcomes li { display: flex; justify-content: space-between; gap: var(--space-2); font-size: var(--step--1); padding: var(--space-1) var(--space-3); border-radius: var(--radius-s); }
+.sys { color: var(--ink-2); }
+.right { background: var(--right-soft); color: var(--right); }
+.wrong { background: var(--wrong-soft); color: var(--wrong); }
+.abstain { background: var(--rule-soft); color: var(--ink-2); }
+.empty { color: var(--ink-3); }

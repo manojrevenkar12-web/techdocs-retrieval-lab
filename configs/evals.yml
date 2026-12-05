@@ -1,0 +1,101 @@
+# Pre-registered on dev libraries (seeds 1-3) before the held-out libraries were scored.
+# `trl check` evaluates these on reports/heldout.json once it exists.
+checks:
+  - id: agent_answers_two_hop
+    owner: retrieval
+    claim: Following See Also links answers at least 10% more two-hop questions than the same retriever without the agent.
+    metric: systems.agent.multi_hop_acc
+    ratio_to: systems.hybrid_rerank.multi_hop_acc
+    op: ge
+    value: 1.10
+  - id: agent_cheap
+    owner: retrieval
+    claim: The agent needs at most 1.5 retrieval calls per question on average.
+    metric: systems.agent.calls
+    op: le
+    value: 1.5
+  - id: symbol_check_cuts_wrong_answers
+    owner: answers
+    claim: Checking the named symbol cuts wrong answers to at most a quarter of the unchecked reader's.
+    metric: systems.agent.wrong_answer_rate
+    ratio_to: systems.agent_unchecked.wrong_answer_rate
+    op: le
+    value: 0.25
+  - id: abstains_when_no_answer
+    owner: answers
+    claim: The agent abstains on at least 90% of questions that have no answer.
+    metric: systems.agent.unanswerable_acc
+    op: ge
+    value: 0.90
+  - id: agent_verified_accuracy
+    owner: answers
+    claim: The agent is right on at least 90% of questions the code can verify.
+    metric: systems.agent.verifiable_acc
+    op: ge
+    value: 0.90
+  - id: agent_not_worse_than_bm25
+    owner: answers
+    claim: The agent is at least as accurate as BM25 on verified questions.
+    metric: systems.agent.verifiable_acc
+    op: ge
+    compare: systems.bm25.verifiable_acc
+  - id: synthetic_questions_help
+    owner: training
+    claim: Training on synthetic questions puts the right document first more often than self-supervision alone.
+    metric: systems.dense_ft.answerable_r1
+    op: gt
+    compare: systems.dense_self.answerable_r1
+  - id: label_free_adaptation_helps
+    owner: training
+    claim: Adapting to the new library's own docs, with no labels, puts the right document first more often than not adapting.
+    metric: systems.dense_adapted.answerable_r1
+    op: gt
+    compare: systems.dense_ft_hn.answerable_r1
+  - id: hybrid_beats_bm25_on_described
+    owner: retrieval
+    claim: When a question describes a function without naming it, the hybrid finds it first more often than BM25.
+    metric: systems.hybrid.described_r1
+    op: gt
+    compare: systems.bm25.described_r1
+  - id: hybrid_beats_dense_on_described
+    owner: retrieval
+    claim: The hybrid also beats the dense encoder alone on those questions.
+    metric: systems.hybrid.described_r1
+    op: gt
+    compare: systems.dense_adapted.described_r1
+  - id: reranker_helps
+    owner: retrieval
+    claim: The cross-encoder puts the right document first more often than the hybrid it reranks.
+    metric: systems.hybrid_rerank.answerable_r1
+    op: gt
+    compare: systems.hybrid.answerable_r1
+  - id: structural_judge_trustworthy
+    owner: evaluation
+    claim: The symbol-and-parameter judge agrees with code-verified truth at kappa 0.6 or more.
+    metric: judges.symbol_consistency.kappa
+    op: ge
+    value: 0.6
+  - id: model_judge_weaker
+    owner: evaluation
+    claim: The cross-encoder used as a judge agrees with the truth less than the structural judge.
+    metric: judges.cross_encoder.kappa
+    op: lt
+    compare: judges.symbol_consistency.kappa
+  - id: model_judge_misses_right_answers
+    owner: evaluation
+    claim: The cross-encoder judge rejects more than 40% of right answers (recall under 0.6).
+    metric: judges.cross_encoder.recall
+    op: lt
+    value: 0.6
+  - id: provenance_ranks_systems
+    owner: evaluation
+    claim: Ranking systems by provenance (right document first) agrees with ranking by verified accuracy (Kendall tau above 0).
+    metric: silver_vs_verified_tau
+    op: gt
+    value: 0.0
+  - id: agent_fast_enough
+    owner: retrieval
+    claim: The agent's 95th-percentile retrieval time stays under 300 ms on two CPU cores.
+    metric: systems.agent.p95_ms
+    op: lt
+    value: 300

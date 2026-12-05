@@ -1,0 +1,24 @@
+.wrap { margin: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius-m); padding: var(--space-5); display: grid; gap: var(--space-4); }
+.picker { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.picker legend { font-size: var(--step--1); color: var(--ink-3); padding: 0; margin-bottom: var(--space-2); }
+.picker label { border: 1px solid var(--rule); border-radius: 999px; padding: var(--space-1) var(--space-3); cursor: pointer; font-size: var(--step--1);
+  transition: background var(--dur-quick) var(--ease-out); }
+.picker input { position: absolute; opacity: 0; pointer-events: none; }
+.picker label:has(input:focus-visible) { outline: 3px solid var(--combined); outline-offset: 2px; }
+.on { background: var(--ink); color: var(--surface); border-color: var(--ink) !important; }
+.note { color: var(--ink-2); }
+.rows { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+.row { display: grid; grid-template-columns: 16rem 1fr 5rem; gap: var(--space-3); align-items: center; }
+@media (max-width: 680px) { .row { grid-template-columns: 9rem 1fr 4rem; } .name { font-size: 12px; } }
+.name { font-size: var(--step--1); color: var(--ink-2); }
+.track { position: relative; height: 18px; border-bottom: 1px solid var(--rule-soft); }
+.dot { position: absolute; top: 3px; width: 12px; height: 12px; border-radius: 50%; transform: translateX(-6px); box-shadow: 0 0 0 2px var(--surface); }
+.whisker { position: absolute; top: 8px; height: 2px; background: var(--ink-3); }
+.lexical { background: var(--lexical); }
+.dense { background: var(--dense); }
+.combined { background: var(--combined); }
+.value { text-align: right; font-variant-numeric: tabular-nums; font-size: var(--step--1); }
+.key { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); font-size: var(--step--1); color: var(--ink-2); }
+.key li { display: flex; align-items: center; gap: var(--space-2); }
+.sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.whiskerKey { width: 18px; height: 2px; background: var(--ink-3); display: inline-block; }
